@@ -2,6 +2,10 @@
 
 Run IFTTT applets from a DashHub screen, and let your applets send messages, values and device states back. Anything IFTTT can reach becomes something you can control from DashHub: smart plugs and lights from brands without their own DashHub extension, Google Assistant and Alexa routines, phone notifications, sheets, calendars, emails.
 
+![IFTTT widgets on a DashHub screen: applets, devices, home modes, a message box, values and the inbox](screenshots/overview.png)
+
+![The controls of a lamp driven by IFTTT applets](screenshots/controls.png)
+
 ## Widgets
 
 | Widget            | What it does                                                                                                                                                                                                                                                                                         |
